@@ -8,10 +8,10 @@ const CONFIG = {
   name: "Byte Code",
   titelTeil: "Code",                    // dieser Teil des Namens wird farbig
   tagline: "Fertiger Code für deine Projekte. Direkt nutzbar, sauber und fair lizenziert.",
-  discordLink: "https://discord.gg/DEIN-LINK",   // <-- deinen Einladungslink eintragen
+  discordLink: "https://discord.gg/buutkNYaUN",   // <-- deinen Einladungslink eintragen
 
   // --- BETA-MODUS: true = Seite ist hinter einem Passwort. Vor dem Start auf false stellen. ---
-  beta: { aktiv: true, passwort: "beta123" },     // <-- Passwort ändern!
+  beta: { aktiv: true, passwort: "JustinByte.Beta" },     // <-- Passwort ändern!
 
   // --- SALE: gilt automatisch für alle Produkte, bis das Datum vorbei ist ---
   sale: { aktiv: true, name: "Black Friday", prozent: 20, bis: "2026-11-30" },   // bis: Jahr-Monat-Tag, oder "" für unbegrenzt
