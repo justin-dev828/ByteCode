@@ -63,7 +63,7 @@ const CONFIG = {
       beschreibung: "Fertige Bot-Basis mit Befehlen, Event-Handler und Config-Datei.",
       preis: 9.99,
       tags: ["Discord", "JavaScript"],
-      link: "https://discord.gg/DEIN-LINK",
+      link: "https://discord.gg/buutkNYaUN",
       neu: true,
       ausverkauft: false
     },
@@ -73,7 +73,7 @@ const CONFIG = {
       preis: 14.99,
       sale: 25,                 // Beispiel: nur dieses Produkt hat -25 %
       tags: ["Discord", "Python"],
-      link: "https://discord.gg/DEIN-LINK",
+      link: "https://discord.gg/buutkNYaUN",
       neu: false,
       ausverkauft: false
     },
@@ -82,7 +82,7 @@ const CONFIG = {
       beschreibung: "Einfache Webseiten-Vorlage mit HTML, CSS und etwas JavaScript.",
       preis: 4.99,
       tags: ["Web", "HTML"],
-      link: "https://discord.gg/DEIN-LINK",
+      link: "https://discord.gg/buutkNYaUN",
       neu: false,
       ausverkauft: false
     },
@@ -91,7 +91,7 @@ const CONFIG = {
       beschreibung: "Support-Tickets per Knopfdruck mit eigenen Kanälen.",
       preis: 12.5,
       tags: ["Discord", "Python"],
-      link: "https://discord.gg/DEIN-LINK",
+      link: "https://discord.gg/buutkNYaUN",
       neu: false,
       ausverkauft: true
     }
@@ -99,7 +99,7 @@ const CONFIG = {
 
   // --- Skills (level = 0 bis 100) ---
   skills: [
-    { name: "HTML / CSS", level: 60 },
+    { name: "HTML / CSS", level: 70 },
     { name: "JavaScript", level: 50 },
     { name: "Python", level: 40 }
   ],
@@ -107,8 +107,8 @@ const CONFIG = {
   ueberMich: "Hi, ich bin Justin. Ich schreibe Code und verkaufe ihn über meinen Discord-Server. Schreib mir, wenn du etwas Bestimmtes brauchst.",
 
   kontakt: [
-    { text: "Discord-Server", url: "https://discord.gg/DEIN-LINK" },
-    { text: "GitHub", url: "https://github.com/DEIN-NAME" }
+    { text: "Discord-Server", url: "https://discord.gg/buutkNYaUN" },
+    { text: "GitHub", url: "https://github.com/justin-dev828" }
   ],
 
   footer: "© 2026 Byte Code. Alle Rechte vorbehalten."
